@@ -17,58 +17,35 @@
       </nav>
     </header>
     <main>
-<h1 class="title">Privacy Policy</h1>
-<p class="lede">Effective September 2026</p>
-<p>RingLedger ("the app") is built and operated by Alberto Montagnese. We try to collect as
-little data as possible — this page describes exactly what is and isn't
-collected, and how it's used.</p>
+      <h1 class="title">Privacy Policy</h1>
+      <p class="lede">Effective December 2026</p>
+      <p>RingLedger ("the app") is built and operated by Alberto Montagnese. RingLedger is designed around privacy minimization and user control over smart-ring wellness data.</p>
 
-<h2>Data we collect</h2>
-<ul>
-  <li><strong>Device push token.</strong> If you opt in to notifications,
-      we store your APNs device token on our server so we can send you
-      alerts. The token is not linked to any personal identifier.</li>
-  <li><strong>App preferences.</strong> Your filter / subscription choices
-      (e.g. which CBP enrollment offices you want alerts for) are stored
-      on our server and associated only with the device token above.</li>
-  <li><strong>Crash + diagnostic logs.</strong> Apple sends us aggregate
-      crash reports if you've enabled "Share with Developers" in iOS
-      Settings → Privacy. These contain no personal data.</li>
-</ul>
+      <h2>Data stored on your device</h2>
+      <ul>
+        <li><strong>Bluetooth ring authentication key.</strong> Your 16-byte Bluetooth pairing key is stored exclusively in your iPhone's encrypted iOS Keychain and is never sent to our servers.</li>
+        <li><strong>Local wellness cache.</strong> Synced scores, daily summaries, and diagnostic logs are cached locally on your iPhone for instant offline viewing.</li>
+      </ul>
 
-<h2>Data we don't collect</h2>
-<ul>
-  <li>We do not collect your name, email address, phone number, or any
-      government identifier.</li>
-  <li>We do not track your location.</li>
-  <li>We do not sell, rent, or share your data with third parties for
-      advertising or analytics.</li>
-</ul>
+      <h2>Data processed for score computation</h2>
+      <ul>
+        <li><strong>Anonymous install identifier.</strong> On first launch, the app generates a random per-install identifier (<code>u_…</code>) and upload token, unlinked to your name, email, phone number, or Apple ID.</li>
+        <li><strong>Ring sensor history.</strong> When you tap Sync, raw ring sensor packets (motion, MET, heart-beat intervals, temperature, and sleep windows) are transmitted over HTTPS to your isolated cloud namespace to decode sleep stages, effort, steps, and wellness scores.</li>
+        <li><strong>Crash &amp; diagnostic reports.</strong> Apple provides aggregate crash logs only if you have opted into "Share with App Developers" in iOS Settings.</li>
+      </ul>
 
-<h2>Third parties</h2>
-<p>The only third party that ever sees your device token is Apple, via the
-Apple Push Notification service (APNs), which is required to deliver
-notifications.</p>
+      <h2>Data we never collect</h2>
+      <ul>
+        <li>We do not require an account, name, email address, or phone number.</li>
+        <li>We do not collect GPS or location data.</li>
+        <li>We do not sell, rent, or share any user or wellness data with advertisers, data brokers, or third parties.</li>
+      </ul>
 
-<h2>Your choices</h2>
-<ul>
-  <li>You can revoke notification permission at any time in iOS Settings.</li>
-  <li>You can delete the app to stop all data collection. Your stored
-      preferences and device token are deleted from our server within 30
-      days of last use.</li>
-</ul>
+      <h2>Disclaimer</h2>
+      <p>RingLedger wellness scores and physiological metrics are informational estimates only and do not constitute medical advice, diagnosis, or treatment. RingLedger is an independent application and is not affiliated with, endorsed by, or sponsored by Oura Health Oy.</p>
 
-<h2>Children</h2>
-<p>The app is not directed to children under 13 and does not knowingly
-collect data from them.</p>
-
-<h2>Changes</h2>
-<p>If this policy materially changes, the updated version will be published
-here with a new effective date.</p>
-
-<h2>Contact</h2>
-<p>Questions: <a href="mailto:alberto.montagnese@gmail.com">alberto.montagnese@gmail.com</a>.</p>
-
+      <h2>Contact &amp; Data Deletion</h2>
+      <p>To request immediate deletion of an anonymous install namespace or ask any privacy question, email <a href="mailto:alberto.montagnese@gmail.com">alberto.montagnese@gmail.com</a>.</p>
     </main>
     <footer>
       <span>© 2026 Alberto Montagnese</span>
